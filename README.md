@@ -1,5 +1,7 @@
 # 🧠 PolyAgent Core
 
+[English](README.md) · [Українська](README.uk.md)
+
 [![CI](https://github.com/txltedxgod/polyagent-core/actions/workflows/ci.yml/badge.svg)](https://github.com/txltedxgod/polyagent-core/actions)
 [![Python Version](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110+-009688?logo=fastapi)](https://fastapi.tiangolo.com)
